@@ -1,0 +1,11 @@
+symbol,name,sector,weight,active
+AAPL,Apple Inc.,Technology,0.07,true
+MSFT,Microsoft Corp.,Technology,0.06,true
+AMZN,Amazon.com Inc.,Consumer Cyclical,0.03,true
+NVDA,NVIDIA Corp.,Technology,0.03,true
+GOOGL,Alphabet Inc.,Communication Services,0.02,true
+META,Meta Platforms Inc.,Communication Services,0.01,true
+TSLA,Tesla Inc.,Consumer Cyclical,0.01,true
+BRK.B,Berkshire Hathaway Inc.,Financial Services,0.01,true
+UNH,UnitedHealth Group Inc.,Healthcare,0.01,true
+JNJ,Johnson & Johnson,Healthcare,0.01,true

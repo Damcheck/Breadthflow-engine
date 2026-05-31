@@ -1,0 +1,11 @@
+symbol,name,sector,weight,active
+AAPL,Apple Inc.,Technology,0.11,true
+MSFT,Microsoft Corp.,Technology,0.10,true
+AMZN,Amazon.com Inc.,Consumer Cyclical,0.05,true
+NVDA,NVIDIA Corp.,Technology,0.04,true
+GOOG,Alphabet Inc.,Communication Services,0.03,true
+META,Meta Platforms Inc.,Communication Services,0.03,true
+TSLA,Tesla Inc.,Consumer Cyclical,0.03,true
+AVGO,Broadcom Inc.,Technology,0.02,true
+PEP,PepsiCo Inc.,Consumer Defensive,0.02,true
+COST,Costco Wholesale Corp.,Consumer Defensive,0.02,true

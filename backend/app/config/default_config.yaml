@@ -1,0 +1,54 @@
+# Default configuration file for BreadthFlow Engine.
+
+universe:
+  size: 200
+  index_symbol: "SPY"
+  groups: ["SPY", "QQQ", "IWM"]
+
+mock_data:
+  simulation_speed: 1.0
+  tick_rate_hz: 10.0
+  symbols_per_tick: 5
+
+replay:
+  file: "data/replay/sample_session.jsonl"
+  speed_multiplier: 1.0
+
+breadth:
+  windows_seconds: [30, 60, 300, 1200]
+  burst_threshold: 15.0
+  min_price_move_for_new_hl: 0.05
+  debounce_ticks: 3
+
+ema:
+  period: 20
+  timeframe: "5m"
+
+regime:
+  bullish_pressure_min: 40.0
+  bearish_pressure_max: -40.0
+  choppy_pressure_band: 20.0
+  min_tick_rate_hz: 0.5
+
+signals:
+  pressure_score_long_threshold: 35.0
+  pressure_score_short_threshold: -35.0
+  min_high_low_ratio: 1.5
+  cooldown_seconds: 60.0
+  max_trades_per_day: 10
+
+paper_trading:
+  starting_balance: 10000.0
+  risk_per_trade: 0.01
+  slippage_bps: 5.0
+  commission_per_trade: 1.50
+  max_daily_loss: 500.0
+  order_latency_ms: 150.0
+  stop_loss_pct: 0.005
+  take_profit_pct: 0.010
+  trailing_stop_pct: 0.003
+
+websocket:
+  broadcast_interval_ms: 100
+  max_log_events: 500
+  max_chart_bars: 300

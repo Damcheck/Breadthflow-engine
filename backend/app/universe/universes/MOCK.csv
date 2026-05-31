@@ -1,0 +1,4 @@
+symbol,name,sector,weight,active
+MOCK1,Mock Corp 1,Mock,0.1,true
+MOCK2,Mock Corp 2,Mock,0.1,true
+MOCK3,Mock Corp 3,Mock,0.1,true
